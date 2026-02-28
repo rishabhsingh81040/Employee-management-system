@@ -1,0 +1,6 @@
+{
+    "pass": "YOUR_PASSWORD_HERE",
+    "user": "root",
+    "host": "localhost",
+    "database": "employees"
+}
